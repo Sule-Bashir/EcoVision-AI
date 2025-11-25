@@ -1,0 +1,56 @@
+{
+    "plastic_bottle": {
+        "name": "Plastic Bottle",
+        "co2_kg": 0.0828,
+        "water_liters": 5.6,
+        "waste_kg": 0.5,
+        "alternatives": ["Reusable bottle", "Glass container"],
+        "recyclable": true,
+        "disposal_tip": "Recycle in plastic bin"
+    },
+    "paper_cup": {
+        "name": "Paper Cup",
+        "co2_kg": 0.0125,
+        "water_liters": 2.1,
+        "waste_kg": 0.1,
+        "alternatives": ["Ceramic mug", "Travel mug"],
+        "recyclable": true,
+        "disposal_tip": "Recycle if clean, otherwise compost"
+    },
+    "aluminum_can": {
+        "name": "Aluminum Can",
+        "co2_kg": 0.096,
+        "water_liters": 3.5,
+        "waste_kg": 0.3,
+        "alternatives": ["Reusable container"],
+        "recyclable": true,
+        "disposal_tip": "Highly recyclable - always recycle"
+    },
+    "glass_bottle": {
+        "name": "Glass Bottle", 
+        "co2_kg": 0.15,
+        "water_liters": 8.0,
+        "waste_kg": 0.6,
+        "alternatives": ["Reusable glass", "Aluminum can"],
+        "recyclable": true,
+        "disposal_tip": "Recycle in glass bin"
+    },
+    "battery": {
+        "name": "Battery",
+        "co2_kg": 0.05,
+        "water_liters": 1.2,
+        "waste_kg": 0.2,
+        "alternatives": ["Rechargeable batteries"],
+        "recyclable": false,
+        "disposal_tip": "Hazardous waste - special disposal needed"
+    },
+    "electronics": {
+        "name": "Electronics",
+        "co2_kg": 0.2,
+        "water_liters": 10.5,
+        "waste_kg": 0.8,
+        "alternatives": ["Repair instead of replace", "Buy refurbished"],
+        "recyclable": true,
+        "disposal_tip": "E-waste recycling centers"
+    }
+}

@@ -1,0 +1,5 @@
+{
+    "model_path": "models/",
+    "impact_data_path": "data/impact_database.json", 
+    "user_data_path": "data/user_stats.json"
+}
